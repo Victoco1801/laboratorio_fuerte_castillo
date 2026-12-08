@@ -1,0 +1,364 @@
+
+
+/* ========== PERFIL - DISEÑO IDÉNTICO AL DASHBOARD ========== */
+.profile-home {
+    padding: 20px;
+    /* max-width: 1400px; */
+    margin: 0 auto;
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    /* min-height: 100vh; */
+}
+
+/* Tarjeta de Bienvenida del Perfil */
+.profile-welcome-card {
+    background: rgb(5, 96, 148);
+    color: white;
+    padding: 30px;
+    border-radius: 25px;
+    margin-bottom: 40px;
+    box-shadow: 0 15px 50px rgba(5, 96, 148, 0.3);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.profile-welcome-card::before {
+    content: "";
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(255,255,255,0.1) 1px, transparent 1px);
+    background-size: 30px 30px;
+    opacity: 0.3;
+}
+
+.profile-welcome-content h1 {
+    margin: 0 0 10px 0;
+    font-size: 2.2em;
+    font-weight: 700;
+}
+
+.profile-lab-name {
+    margin: 0 0 25px 0;
+    font-size: 1.3em;
+    opacity: 0.9;
+    font-weight: 300;
+}
+
+.profile-user-info {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.profile-last-access {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    backdrop-filter: blur(10px);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.profile-welcome-graphic {
+    font-size: 6em;
+    opacity: 0.2;
+    animation: pulse 2s infinite;
+}
+
+/* Sección de Configuración - Igual que Estadísticas */
+.profile-config-section {
+    margin-bottom: 20px;
+}
+
+.profile-config-section .section-title {
+    font-weight: 700;
+    color: var(--text);
+    margin-bottom: 30px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.profile-config-section .section-title i {
+    color: var(--color-azul-medio);
+}
+
+.profile-config-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 25px;
+}
+
+/* Tarjetas de Configuración - Igual que Estadísticas */
+.config-card {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    position: relative;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+.config-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+}
+
+.config-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+    text-decoration: none;
+    color: inherit;
+}
+
+.config-content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 15px;
+}
+
+.config-icon {
+    width: 70px;
+    height: 70px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2em;
+    color: white;
+    flex-shrink: 0;
+}
+
+.config-info h3 {
+    margin: 0 0 8px 0;
+    font-size: 1.1em;
+    color: var(--text);
+    font-weight: 700;
+}
+
+.config-info p {
+    margin: 0;
+    color: var(--text-light);
+    font-size: 0.9em;
+    line-height: 1.4;
+}
+
+.config-badge {
+    background: rgba(0, 0, 0, 0.05);
+    padding: 6px 12px;
+    border-radius: 15px;
+    font-size: 0.8em;
+    font-weight: 600;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: inline-block;
+}
+
+/* Colores para tarjetas de configuración */
+.card-password::before { background: linear-gradient(90deg, var(--color-verde-agua), #27ae60); }
+.card-password .config-icon { background: linear-gradient(135deg, var(--color-verde-agua), #27ae60); }
+.card-password .config-badge { color: var(--color-verde-agua); }
+
+.card-security::before { background: linear-gradient(90deg, var(--color-azul-claro), #3498db); }
+.card-security .config-icon { background: linear-gradient(135deg, var(--color-azul-claro), #3498db); }
+.card-security .config-badge { color: var(--color-azul-claro); }
+
+/* Sección de Información Personal - Igual que Acciones Rápidas */
+.profile-info-section {
+    background: white;
+    padding: 20px;
+    border-radius: 25px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+    margin-bottom: 40px;
+}
+
+.profile-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.info-item-card {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    background: linear-gradient(135deg, #f8f9ff 0%, #f0f4ff 100%);
+    border: 2px solid transparent;
+    border-radius: 20px;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    position: relative;
+    overflow: hidden;
+}
+
+.info-item-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+    transition: left 0.6s;
+}
+
+.info-item-card:hover::before {
+    left: 100%;
+}
+
+.info-item-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    border-color: var(--color-azul-medio);
+}
+
+.info-item-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8em;
+    color: white;
+    margin-right: 20px;
+    flex-shrink: 0;
+    background: linear-gradient(135deg, var(--color-azul-medio), #2c6fbb);
+}
+
+.info-item-content {
+    flex: 1;
+}
+
+.info-item-content h4 {
+    margin: 0 0 5px 0;
+    font-weight: 600;
+    font-size: 1.1em;
+    color: black;
+}
+
+.info-item-content span {
+    color: rgb(37, 37, 37);
+    font-size: 0.95em;
+}
+
+/* Colores para íconos de información */
+.info-user .info-item-icon { background: linear-gradient(135deg, #667eea, #764ba2); }
+.info-email .info-item-icon { background: linear-gradient(135deg, var(--color-verde-agua), #27ae60); }
+.info-date .info-item-icon { background: linear-gradient(135deg, var(--color-naranja), #e67e22); }
+.info-role .info-item-icon { background: linear-gradient(135deg, #9b59b6, #8e44ad); }
+
+/* Badge de rol */
+.role-badge-profile {
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 0.85em;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.role_administrador {
+    background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+    color: #1976d2;
+    border: 2px solid #90caf9;
+}
+
+.role_tecnico {
+    background: linear-gradient(135deg, #f3e5f5, #e1bee7);
+    color: #7b1fa2;
+    border: 2px solid #ce93d8;
+}
+
+.role_recepcionista {
+    background: linear-gradient(135deg, #e8f5e8, #c8e6c9);
+    color: #2e7d32;
+    border: 2px solid #a5d6a7;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .profile-home {
+        padding: 20px;
+    }
+    
+    .profile-welcome-card {
+        padding: 30px 20px;
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+    
+    .profile-welcome-content h1 {
+        font-size: 1.8em;
+    }
+    
+    .profile-welcome-graphic {
+        font-size: 4em;
+    }
+    
+    .profile-config-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .config-card {
+        padding: 20px;
+    }
+    
+    .config-content {
+        gap: 15px;
+    }
+    
+    .config-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 1.6em;
+    }
+    
+    .profile-info-section {
+        padding: 25px 20px;
+    }
+    
+    .profile-info-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    
+    .info-item-card {
+        padding: 20px;
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .info-item-icon {
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+    
+    .profile-user-info {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
