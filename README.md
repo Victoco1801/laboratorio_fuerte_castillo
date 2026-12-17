@@ -85,15 +85,13 @@ Aplicación **PHP nativo** (sin framework) con un único punto de entrada (`inde
 
 ## Capturas de pantalla
 
-> Agrega aquí 2 a 4 capturas nítidas en `docs/screenshots/`. Se sugieren estas pantallas. **Usa datos ficticios o difumina los datos de pacientes.**
-
 | Inicio de sesión | Panel principal |
 |---|---|
-| ![Login](docs/screenshots/login.png) | ![Dashboard](docs/screenshots/dashboard.png) |
+| ![Login](assets/img/login.png) | ![Dashboard](assets/img/dashboard.png) |
 
 | Registro de resultados | Resultado en PDF |
 |---|---|
-| ![Resultados](docs/screenshots/resultados.png) | ![PDF](docs/screenshots/resultado-pdf.png) |
+| ![Resultados](assets/img/resultados.png) | ![PDF](assets/img/resultado.png) |
 
 ---
 
